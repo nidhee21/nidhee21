@@ -33,26 +33,26 @@ def generate_contribution_card(total, repositories):
     since = FIRST_COMMIT_DATE.strftime("%b %-d, %Y")
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="360" height="144" viewBox="0 0 360 144" role="img" aria-labelledby="title desc">
 <title id="title">GitHub profile statistics</title>
-<desc id="desc">{total:,} total contributions and {repositories:,} repositories since {since}.</desc>
+<desc id="desc">{total:,} total contributions and {repositories:,} public repositories since {since}.</desc>
 <rect x="1" y="1" width="358" height="142" rx="12" fill="#0d1117" stroke="#30363d"/>
 <line x1="180" y1="22" x2="180" y2="103" stroke="#30363d"/>
 <text x="90" y="61" text-anchor="middle" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700">{total:,}</text>
 <text x="90" y="85" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Contributions</text>
 <text x="270" y="61" text-anchor="middle" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700">{repositories:,}</text>
-<text x="270" y="85" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Repositories</text>
+<text x="270" y="85" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Public Repositories</text>
 <text x="180" y="122" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Since {since}</text>
 </svg>
 '''
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(svg, encoding="utf-8")
-    print(f"Generated profile stats card: {total:,} contributions, {repositories:,} repositories.")
+    print(f"Generated profile stats card: {total:,} contributions, {repositories:,} public repositories.")
 
 def main():
     profile_query = """
     query($login:String!) {
       user(login:$login) {
         createdAt
-        repositories(ownerAffiliations: OWNER, first: 1) {
+        repositories(ownerAffiliations: OWNER, privacy: PUBLIC, first: 1) {
           totalCount
         }
       }
@@ -62,7 +62,7 @@ def main():
     created = dt.datetime.fromisoformat(profile["createdAt"].replace("Z", "+00:00"))
     repository_count = profile["repositories"]["totalCount"]
     if not isinstance(repository_count, int) or repository_count < 0:
-        raise RuntimeError(f"Invalid repository count: {repository_count!r}")
+        raise RuntimeError(f"Invalid public repository count: {repository_count!r}")
 
     now = dt.datetime.now(dt.timezone.utc)
     contribution_query = """
