@@ -2,13 +2,9 @@
 
 Hi, I'm Nidhee Jadhav, a B.Tech CSE student specializing in Cybersecurity and IoT.
 
-I'm focused on building practical cybersecurity skills through hands-on labs, projects, and experimentation. I'm currently strengthening my foundations in Linux, networking, Python, and core security concepts.
-
-**Currently working on:** Cybersecurity fundamentals, virtual labs, and beginner-friendly security projects.
-
-**Open to collaborating on:** Cybersecurity projects, learning labs, technical documentation, and practical security experiments.
-
-**Interested in:** Cybersecurity, hands-on learning, and student-led technology projects.
+- **Currently working on:** Cybersecurity fundamentals, hands-on labs, virtual labs, and beginner-friendly security projects.
+- **Open to collaborating on:** Cybersecurity projects, learning labs, technical documentation, and practical security experiments.
+- **Interested in:** Cybersecurity, hands-on learning, and student-led technology projects.
 
 ## Connect with me
 
