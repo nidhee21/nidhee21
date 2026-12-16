@@ -21,7 +21,8 @@ I’m moving from theory-focused learning to hands-on practice through labs, pro
 ## 📊 GitHub Statistics
 <!-- LIFETIME-CONTRIBUTIONS:START -->
 ### 🌱 Lifetime Contributions
-_Updating automatically after the first successful workflow run._
+**64** contributions since account creation
+<sub>Recalculated from the account creation date using GitHub's contribution calendar · Updated 2026-12-16.</sub>
 <!-- LIFETIME-CONTRIBUTIONS:END -->
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nidhee21&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
