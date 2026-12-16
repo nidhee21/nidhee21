@@ -1,10 +1,10 @@
 name: Update total contributions
 
 on:
-  # Refresh account-wide GitHub statistics every 15 minutes.
-  # This picks up eligible activity across repositories without per-repo workflows.
+  # Refresh account-wide GitHub statistics once daily.
+  # This covers eligible activity across repositories without per-repo workflows.
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17 2 * * *"
   workflow_dispatch:
 
 permissions:
