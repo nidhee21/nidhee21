@@ -41,8 +41,10 @@ def main():
     query = """
     query($login:String!, $from:DateTime!, $to:DateTime!) {
       user(login:$login) {
-        contributionsCollection(from:$from, to:$to, includePrivateContributions:true) {
-          totalContributions
+        contributionsCollection(from:$from, to:$to) {
+          contributionCalendar {
+            totalContributions
+          }
         }
       }
     }
@@ -54,7 +56,7 @@ def main():
         end = min(now, dt.datetime(year + 1, 1, 1, tzinfo=dt.timezone.utc) - dt.timedelta(seconds=1))
         if start <= end:
             result = graphql(query, {"login": LOGIN, "from": iso(start), "to": iso(end)})
-            count = result["user"]["contributionsCollection"]["totalContributions"]
+            count = result["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
             if not isinstance(count, int) or count < 0:
                 raise RuntimeError(f"Invalid contribution total for {year}: {count!r}")
             total += count
@@ -70,7 +72,7 @@ def main():
         f"{START}\n"
         "### 🌱 Lifetime Contributions\n"
         f"**{total:,}** contributions since account creation\n"
-        f"<sub>Automatically verified on {now:%Y-%m-%d} · Includes private contributions where GitHub makes them available.</sub>\n"
+        f"<sub>Recalculated from the account creation date using GitHub's contribution calendar · Updated {now:%Y-%m-%d}.</sub>\n"
         f"{END}"
     )
     if START in content and END in content:
