@@ -29,6 +29,3 @@ I’m moving from theory-focused learning to hands-on practice through labs, pro
 
 ### Most Used Languages
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nidhee21&theme=dark&hide_border=true&layout=compact&langs_count=8)
-
----
-[![Profile Visitors](https://visitcount.itsvg.in/api?id=nidhee21&icon=0&color=0)](https://visitcount.itsvg.in)
