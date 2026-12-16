@@ -17,10 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.x"
 
@@ -31,12 +31,12 @@ jobs:
 
       - name: Commit README only when changed
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md assets/github-overview.svg; then
             echo "README is already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: update lifetime GitHub contributions"
+          git add README.md assets/github-overview.svg
+          git commit -m "chore: update lifetime GitHub profile stats"
           git push
