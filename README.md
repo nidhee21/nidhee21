@@ -25,7 +25,7 @@ I’m moving from theory-focused learning to hands-on practice through labs, pro
 <sub>Recalculated from the account creation date using GitHub's contribution calendar · Updated 2026-12-16.</sub>
 <!-- LIFETIME-CONTRIBUTIONS:END -->
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nidhee21&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Overview](./assets/github-overview.svg)
 
 ### Most Used Languages
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nidhee21&theme=dark&hide_border=true&layout=compact&langs_count=8)
