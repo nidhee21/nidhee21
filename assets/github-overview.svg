@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="132" viewBox="0 0 360 132" role="img" aria-labelledby="title desc">
-<title id="title">GitHub total contributions</title>
-<desc id="desc">156 total contributions from July 22, 2025 to present.</desc>
-<rect x="1" y="1" width="358" height="130" rx="12" fill="#0d1117" stroke="#30363d"/>
-<text x="180" y="61" text-anchor="middle" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">156</text>
-<text x="180" y="87" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Total Contributions</text>
-<text x="180" y="109" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Jul 22, 2025 - Present</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="144" viewBox="0 0 360 144" role="img" aria-labelledby="title desc">
+<title id="title">GitHub profile statistics</title>
+<desc id="desc">156 total contributions and 7 repositories since Jan 3, 2026.</desc>
+<rect x="1" y="1" width="358" height="142" rx="12" fill="#0d1117" stroke="#30363d"/>
+<line x1="180" y1="22" x2="180" y2="103" stroke="#30363d"/>
+<text x="90" y="61" text-anchor="middle" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700">156</text>
+<text x="90" y="85" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Contributions</text>
+<text x="270" y="61" text-anchor="middle" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700">7</text>
+<text x="270" y="85" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Repositories</text>
+<text x="180" y="122" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Since Jan 3, 2026</text>
 </svg>
