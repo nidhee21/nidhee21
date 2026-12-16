@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="190" viewBox="0 0 720 190" role="img" aria-labelledby="title desc">
+<title id="title">GitHub overview</title>
+<desc id="desc">This card is populated automatically by the next GitHub Actions run.</desc>
+<rect width="718" height="188" x="1" y="1" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="48" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">GitHub Overview</text>
+<text x="28" y="82" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="14">Stats card will populate automatically when this workflow runs.</text>
+<text x="28" y="120" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="13">No external stats service · Generated in this repository</text>
+</svg>
